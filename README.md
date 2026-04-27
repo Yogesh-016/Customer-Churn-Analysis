@@ -158,7 +158,3 @@ Three classifiers were trained and evaluated:
 Built as part of a data analysis project to understand and predict customer churn using real-world tabular data and machine learning.
 
 ---
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
